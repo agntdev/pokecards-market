@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Create Listing",
+    "steps": [
+      {
+        "expect": [
+          {
+            "method": "sendMessage",
+            "payload": {
+              "text": "Begin listing creation process for sellers"
+            }
+          }
+        ],
+        "send": {
+          "callback": "create_listing:start"
+        }
+      }
+    ]
+  }
+]
